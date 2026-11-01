@@ -1,4 +1,4 @@
-# TradeStation (tradestation)
+# TradeStation
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,100 +66,190 @@
 
 TradeStation is a financial brokerage and trading platform offering a collection of RESTful brokerage and market data services for building trading applications for stocks, options, futures, and cryptocurrency. The API provides endpoints for account management, order placement and execution, real-time and historical market data, option chains, symbol information, and HTTP streaming for live market feeds. TradeStation supports advanced order types including bracket, OCO, OSO, and multi-leg options orders with OAuth2 authentication.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/tradestation/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/tradestation/refs/heads/main/apis.yml)
+**Areas:** Brokerage · Cryptocurrency · Finance · Futures · Market Data · Options · Stocks · Trading · Financial Services
 
-## Scope
+## TradeStation on APIs.io
 
-- **Type:** Index
+Everything profiled for TradeStation is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tradestation/](https://apis.io/providers/tradestation/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (6)
 
-- Brokerage
-- Cryptocurrency
-- Finance
-- Futures
-- Market Data
-- Options
-- Stocks
-- Trading
+- [TradeStation Streaming API](https://apis.io/apis/tradestation/tradestation-streaming/) — The TradeStation Streaming API provides real-time HTTP streaming endpoints using chunked transfer encoding with newline-delimited JSON for market data and…
+- [TradeStation Accounts API](https://apis.io/apis/tradestation/tradestation-accounts-api/) — Retrieve account information including account details, balances, beginning-of-day balances, positions, orders, historical orders, and cryptocurrency wallets.
+- [TradeStation Market Data API](https://apis.io/apis/tradestation/tradestation-market-data-api/) — Access real-time and historical market data including quotes, bar charts, symbol information, symbol lists, and cryptocurrency pairs.
+- [TradeStation Options API](https://apis.io/apis/tradestation/tradestation-options-api/) — Retrieve options-related market data including expirations, strike prices, spread types, and risk/reward calculations.
+- [TradeStation Order Execution API](https://apis.io/apis/tradestation/tradestation-order-execution-api/) — Place, confirm, modify, and cancel orders for stocks, options, and futures. Includes support for group orders such as bracket and OCO orders.
+- [TradeStation Reference Data API](https://apis.io/apis/tradestation/tradestation-reference-data-api/) — Access reference data for order execution including activation triggers and available routing destinations.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-03-24
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### AsyncAPI (1)
 
-### TradeStation API
+Event-driven and webhook contracts.
 
-The TradeStation REST API provides brokerage and market data services for building trading applications. Covers account management, order placement and execution, real-time and historical market data, option chains, symbol information, and reference data. Supports stocks, options, futures, and cryptocurrency with OAuth2 authentication.
+- [TradeStation Streaming API](https://apis.io/asyncapis/tradestation/tradestation-streaming-asyncapi/)
 
-- **Human URL:** [https://api.tradestation.com/docs/](https://api.tradestation.com/docs/)
-- **Base URL:** `https://api.tradestation.com`
+#### Event channels (9)
 
-#### Tags
+Individual events and webhooks the provider emits.
 
-- Accounts
-- Brokerage
-- Cryptocurrency
-- Market Data
-- Options
-- Order Execution
-- Stocks
-- Trading
+- [/v3/brokerage/stream/accounts/{accountId}/wallets](https://apis.io/channels/tradestation/v3-brokerage-stream-accounts-accountid-wallets/)
+- [/v3/brokerage/stream/accounts/{accountIds}/orders](https://apis.io/channels/tradestation/v3-brokerage-stream-accounts-accountids-orders/)
+- [/v3/brokerage/stream/accounts/{accountIds}/orders/{orderIds}](https://apis.io/channels/tradestation/v3-brokerage-stream-accounts-accountids-orders-orderids/)
+- [/v3/brokerage/stream/accounts/{accountIds}/positions](https://apis.io/channels/tradestation/v3-brokerage-stream-accounts-accountids-positions/)
+- [/v3/marketdata/stream/barcharts/{symbol}](https://apis.io/channels/tradestation/v3-marketdata-stream-barcharts-symbol/)
+- [/v3/marketdata/stream/marketdepth/aggregates/{symbol}](https://apis.io/channels/tradestation/v3-marketdata-stream-marketdepth-aggregates-symbol/)
+- [/v3/marketdata/stream/options/chains/{underlying}](https://apis.io/channels/tradestation/v3-marketdata-stream-options-chains-underlying/)
+- [/v3/marketdata/stream/options/quotes](https://apis.io/channels/tradestation/v3-marketdata-stream-options-quotes/)
+- [/v3/marketdata/stream/quotes/{symbols}](https://apis.io/channels/tradestation/v3-marketdata-stream-quotes-symbols/)
 
-#### Properties
+#### Agentic access (1)
 
-- [Documentation](https://api.tradestation.com/docs/)
-- [OpenAPI](openapi/tradestation-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tradestation-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tradestation-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [AsyncAPI](asyncapi/tradestation-streaming-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [JSON Schema](json-schema/tradestation-order-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/tradestation-order-structure.json)
-- [JSON-LD](json-ld/tradestation-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Spectral Rules](rules/tradestation-rules.yml)
-- [Vocabulary](vocabulary/tradestation-vocabulary.yml)
-- [Git Hub Org](https://github.com/tradestation)
-- [A P I Specification](https://tradestation.github.io/api-docs/)
+Which operations an agent can call, which act, and which need a human in the loop.
 
-### TradeStation Streaming API
+- [Tradestation Agentic Access](https://apis.io/agentic-access/tradestation/tradestation-agentic-access/)
 
-The TradeStation Streaming API provides real-time HTTP streaming endpoints using chunked transfer encoding with newline-delimited JSON for market data and brokerage events. Streams deliver live quote updates, bar chart data, and order status changes with minimal latency.
+#### JSON Schema (1)
 
-- **Human URL:** [https://api.tradestation.com/docs/](https://api.tradestation.com/docs/)
-- **Base URL:** `https://api.tradestation.com`
+The data models the API reads and writes.
 
-#### Tags
+- [TradeStation Order](https://apis.io/schemas/tradestation/tradestation-order/)
 
-- Bar Charts
-- Cryptocurrency
-- Market Data
-- Options
-- Order Status
-- Real-Time
-- Streaming
+#### JSON Structure (1)
 
-#### Properties
+Data models expressed in JSON Structure.
 
-- [Documentation](https://api.tradestation.com/docs/)
-- [AsyncAPI](asyncapi/tradestation-streaming-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/tradestation-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tradestation-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Tradestation Order Structure](https://apis.io/json-structure/tradestation/tradestation-order-structure/)
 
-## Common Properties
+#### JSON-LD (1)
 
-- [LinkedIn](https://www.linkedin.com/company/tradestation)
+Linked-data contexts for the provider's vocabulary.
+
+- [Tradestation Context](https://apis.io/jsonld/tradestation/tradestation-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [TradeStation API Vocabulary](https://apis.io/vocabularies/tradestation/tradestation-vocabulary/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Tradestation Get Quotes Example](https://apis.io/examples/tradestation/tradestation-get-quotes-example/)
+- [Tradestation Place Order Example](https://apis.io/examples/tradestation/tradestation-place-order-example/)
+
+#### Collections (6)
+
+Postman and Open Collection request collections.
+
+- [TradeStation Accounts API](https://apis.io/collections/tradestation/open-tradestation-accounts-api/)
+- [TradeStation API](https://apis.io/collections/tradestation/open-tradestation-api/)
+- [TradeStation Accounts Market Data API](https://apis.io/collections/tradestation/open-tradestation-market-data-api/)
+- [TradeStation Accounts Options API](https://apis.io/collections/tradestation/open-tradestation-options-api/)
+- [TradeStation Accounts Order Execution API](https://apis.io/collections/tradestation/open-tradestation-order-execution-api/)
+- [TradeStation Accounts Reference Data API](https://apis.io/collections/tradestation/open-tradestation-reference-data-api/)
+
+#### Governance rules (3)
+
+Spectral rulesets for the provider's contracts.
+
+- [TradeStation — asyncapi rules](https://apis.io/rules/tradestation/tradestation-asyncapi-spectral-rules/)
+- [TradeStation — jsonschema rules](https://apis.io/rules/tradestation/tradestation-jsonschema-spectral-rules/)
+- [TradeStation API Rules](https://apis.io/rules/tradestation/tradestation-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tradestation Authentication](https://apis.io/security/tradestation/tradestation-authentication/)
+- [Tradestation Domain Security](https://apis.io/security/tradestation/tradestation-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Tradestation Scopes](https://apis.io/scopes/tradestation/tradestation-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tradestation Plans Pricing](https://apis.io/plans/tradestation/tradestation-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Tradestation Rate Limits](https://apis.io/rate-limits/tradestation/tradestation-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Tradestation Finops](https://apis.io/finops/tradestation/tradestation-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.tradestation.com)
-- [Developer](https://developer.tradestation.com)
 - [Documentation](https://api.tradestation.com/docs/)
-- [Authentication](https://api.tradestation.com/docs/fundamentals/authentication/)
-- [Git Hub](https://github.com/tradestation)
-- [Rate Limiting](https://api.tradestation.com/docs/fundamentals/rate-limiting/)
-- [Terms of Service](https://www.tradestation.com/important-information/)
-- [L L Ms Txt](https://developer.tradestation.com/llms.txt)
+- [Blog](https://www.tradestation.com/insights/feed/)
+- [Terms of service](https://www.tradestation.com/important-information/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 38.8** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 66.8 |
+| Contract governance | 27.3 |
+| Operational transparency | 13.2 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 18.4 |
+
+**Agent readiness 31.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 34.3** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tradestation/](https://apis.io/providers/tradestation/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TradeStation: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tradestation/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

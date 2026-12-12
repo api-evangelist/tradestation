@@ -72,7 +72,7 @@ TradeStation is a financial brokerage and trading platform offering a collection
 
 Everything profiled for TradeStation is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tradestation/](https://apis.io/providers/tradestation/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (8)
 
 - [TradeStation Streaming API](https://apis.io/apis/tradestation/tradestation-streaming/) — The TradeStation Streaming API provides real-time HTTP streaming endpoints using chunked transfer encoding with newline-delimited JSON for market data and…
 - [TradeStation Accounts API](https://apis.io/apis/tradestation/tradestation-accounts-api/) — Retrieve account information including account details, balances, beginning-of-day balances, positions, orders, historical orders, and cryptocurrency wallets.
@@ -80,6 +80,8 @@ Everything profiled for TradeStation is published on APIs.io rather than in this
 - [TradeStation Options API](https://apis.io/apis/tradestation/tradestation-options-api/) — Retrieve options-related market data including expirations, strike prices, spread types, and risk/reward calculations.
 - [TradeStation Order Execution API](https://apis.io/apis/tradestation/tradestation-order-execution-api/) — Place, confirm, modify, and cancel orders for stocks, options, and futures. Includes support for group orders such as bracket and OCO orders.
 - [TradeStation Reference Data API](https://apis.io/apis/tradestation/tradestation-reference-data-api/) — Access reference data for order execution including activation triggers and available routing destinations.
+- [TradeStation Brokerage API](https://apis.io/apis/tradestation/tradestation-brokerage-api/) — Access to bank accounts, order transactions, and market positions for the given user account.
+- [TradeStation Marketdata API](https://apis.io/apis/tradestation/tradestation-marketdata-api/) — Snapshots and live streams of market data from supported exchanges.
 
 ### Published properties
 
@@ -109,7 +111,7 @@ Individual events and webhooks the provider emits.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Tradestation Agentic Access](https://apis.io/agentic-access/tradestation/tradestation-agentic-access/)
+- [TradeStation Agentic Access](https://apis.io/agentic-access/tradestation/tradestation-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -121,7 +123,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Tradestation Order Structure](https://apis.io/json-structure/tradestation/tradestation-order-structure/)
+- [TradeStation Order Structure](https://apis.io/json-structure/tradestation/tradestation-order-structure/)
 
 #### JSON-LD (1)
 
@@ -139,8 +141,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Tradestation Get Quotes Example](https://apis.io/examples/tradestation/tradestation-get-quotes-example/)
-- [Tradestation Place Order Example](https://apis.io/examples/tradestation/tradestation-place-order-example/)
+- [TradeStation Get Quotes Example](https://apis.io/examples/tradestation/tradestation-get-quotes-example/)
+- [TradeStation Place Order Example](https://apis.io/examples/tradestation/tradestation-place-order-example/)
 
 #### Collections (6)
 
@@ -165,32 +167,32 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tradestation Authentication](https://apis.io/security/tradestation/tradestation-authentication/)
-- [Tradestation Domain Security](https://apis.io/security/tradestation/tradestation-domain-security/)
+- [TradeStation Authentication](https://apis.io/security/tradestation/tradestation-authentication/)
+- [TradeStation Domain Security](https://apis.io/security/tradestation/tradestation-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Tradestation Scopes](https://apis.io/scopes/tradestation/tradestation-scopes/)
+- [TradeStation Scopes](https://apis.io/scopes/tradestation/tradestation-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Tradestation Plans Pricing](https://apis.io/plans/tradestation/tradestation-plans-pricing/)
+- [TradeStation Plans Pricing](https://apis.io/plans/tradestation/tradestation-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Tradestation Rate Limits](https://apis.io/rate-limits/tradestation/tradestation-rate-limits/)
+- [TradeStation Rate Limits](https://apis.io/rate-limits/tradestation/tradestation-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Tradestation Finops](https://apis.io/finops/tradestation/tradestation-finops/)
+- [TradeStation Finops](https://apis.io/finops/tradestation/tradestation-finops/)
 
 ## Where to find this API
 
@@ -198,23 +200,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.tradestation.com)
 - [Documentation](https://api.tradestation.com/docs/)
+- [Getting started](https://api.tradestation.com/docs)
+- [Pricing](https://www.tradestation.com/pricing)
+- [Changelog](https://www.tradestation.com/whats-new/23-5-equities-trading/)
 - [Blog](https://www.tradestation.com/insights/feed/)
 - [Terms of service](https://www.tradestation.com/important-information/)
+- [Privacy policy](https://www.tradestation.com/important-information/privacy-notice)
 
 ## API Evangelist rating
 
-**Kin Score 38.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 66.8 |
+| Contract quality | 68.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 31.5** — agent-ready
+**Agent readiness 32.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -227,7 +233,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -237,8 +243,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.3** — Securities & Market Data
+**Regulatory alignment 28.7** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tradestation/](https://apis.io/providers/tradestation/).
 

@@ -113,11 +113,21 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [TradeStation Agentic Access](https://apis.io/agentic-access/tradestation/tradestation-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
+- [AccountBalancesDefinition](https://apis.io/schemas/tradestation/tradestation-account-balances-definition/)
+- [AccountOrdersDefinition](https://apis.io/schemas/tradestation/tradestation-account-orders-definition/)
+- [AccountPositionsDefinition](https://apis.io/schemas/tradestation/tradestation-account-positions-definition/)
+- [BarchartDefinition](https://apis.io/schemas/tradestation/tradestation-barchart-definition/)
 - [TradeStation Order](https://apis.io/schemas/tradestation/tradestation-order/)
+- [QuoteDefinition](https://apis.io/schemas/tradestation/tradestation-quote-definition/)
+- [SymbolDefinition](https://apis.io/schemas/tradestation/tradestation-symbol-definition/)
+- [SymbolListDefinition](https://apis.io/schemas/tradestation/tradestation-symbol-list-definition/)
+- [SymbolSearchDefinition](https://apis.io/schemas/tradestation/tradestation-symbol-search-definition/)
+- [SymbolSuggestDefinition](https://apis.io/schemas/tradestation/tradestation-symbol-suggest-definition/)
+- [UserAccountsDefinition](https://apis.io/schemas/tradestation/tradestation-user-accounts-definition/)
 
 #### JSON Structure (1)
 
